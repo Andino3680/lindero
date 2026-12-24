@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="es-EC">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Lindero | Tierras y herencias en Loja, Ecuador | Demostración</title>
+  <meta name="description" content="Web de demostración de Lindero, estudio jurídico ficticio de Loja. Elija su parcela para saber qué revisar y qué papeles reunir sobre su terreno.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_EC">
+  <meta property="og:title" content="Lindero | Tierras y herencias en Loja | Demostración">
+  <meta property="og:description" content="Explore un plano interactivo con cinco casos sobre terrenos y herencias. Lindero es un estudio ficticio de Loja, Ecuador.">
+  <link rel="canonical" href="https://andino3680.github.io/lindero/">
+  <meta property="og:url" content="https://andino3680.github.io/lindero/">
+  <meta property="og:image" content="https://andino3680.github.io/lindero/compartir.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Plano de terrenos de colores con cinco casos para elegir, junto al titular ¿Qué pasa con su terreno?">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&amp;family=Andada+Pro:wght@700;800&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "url": "https://andino3680.github.io/lindero/",
+      "inLanguage": "es-EC",
+      "name": "Lindero | Web de demostración",
+      "description": "Demostración de un estudio jurídico ficticio de tierras y herencias en Loja, Ecuador, con cinco casos orientativos."
+    }
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body id="inicio">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <svg class="simbolos" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="whatsapp" viewBox="0 0 24 24">
+      <path d="M3.6 17.3a10 10 0 1 1 3.6 3.5L2 22.1Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <path fill="currentColor" d="M8.3 6.6c-.4 0-.8.2-1.1.6-1.9 2.1-.2 5 1.8 7 2 2.1 5.6 4.1 7.6 2.6.6-.4 1-1.5.9-2 0-.2-.2-.3-.5-.5l-2.2-1.1c-.3-.1-.5-.1-.7.2l-1 1.1c-.2.2-.4.2-.7 0a8.2 8.2 0 0 1-3.1-2.9c-.1-.3-.1-.4.1-.6l.8-1c.2-.3.2-.5.1-.8l-.9-2.1c-.2-.5-.5-.5-1.1-.5Z"/>
+    </symbol>
+  </svg>
+  <p class="aviso">Web de demostración. Lindero es un estudio ficticio.</p>
+  <header>
+    <div class="ancho cabecera">
+      <a href="#inicio" class="marca"><img src="favicon.svg" width="42" height="42" alt="">Lindero</a>
+      <nav aria-label="Principal">
+        <a href="#casos">Casos</a>
+        <a href="#como-trabajamos">Cómo trabajamos</a>
+        <a href="#preguntas">Preguntas</a>
+      </nav>
+      <a class="boton" href="https://wa.me/?text=Hola%2C%20quisiera%20consultar%20sobre%20un%20terreno." rel="noopener noreferrer">
+        <svg aria-hidden="true"><use href="#whatsapp"/></svg>Escribir por WhatsApp
+      </a>
+    </div>
+  </header>
+  <main id="contenido">
+    <div class="portada">
+      <div class="entrada">
+        <h1>¿Qué pasa <br>con su <br>terreno?</h1>
+        <p>Toque la parcela que se parece a su caso. Le decimos qué revisar primero y qué papeles traer.</p>
+      </div>
+      <svg class="plano" viewBox="0 0 840 600" preserveAspectRatio="xMinYMin meet" role="group" aria-label="Plano de terrenos. Elija su caso" xmlns="http://www.w3.org/2000/svg">
+        <defs aria-hidden="true">
+          <marker id="mojon" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="6" refY="6">
+            <circle cx="6" cy="6" r="4.3" fill="#FBFCFA" stroke="#1E2A4A" stroke-width="2"/>
+          </marker>
+          <marker id="hito" markerUnits="userSpaceOnUse" markerWidth="32" markerHeight="32" refX="16" refY="16">
+            <g>
+              <path d="M1 16H31M16 1V31" stroke="#B0124B" stroke-width="2.5" transform="rotate(-12 16 16)"/>
+              <circle cx="16" cy="16" r="5.6" fill="#FBFCFA" stroke="#B0124B" stroke-width="3"/>
+            </g>
+          </marker>
+          <g id="norte" fill="currentColor">
+            <text y="-46" text-anchor="middle" font-size="19" font-weight="700">N</text>
+            <circle r="24" stroke="currentColor" fill="none"/>
+            <path stroke="currentColor" d="M-31 0H31M0 25V32"/>
+            <path stroke="currentColor" stroke-width="1.6" d="M0-37 11 19 0 12-11 19Z"/>
+            <path fill="#FBFCFA" d="M0-31 9 16 0 10Z"/>
+          </g>
+          <path id="cruz" d="M-7 0H7M0-7V7"/>
+          <path id="calle" d="M184 545 666 445"/>
+          <path id="agua" d="M794 143C749 209 743 234 753 292S742 377 719 416"/>
+          <path id="calle-movil" d="M81 416 314 372"/>
+          <filter id="grano" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+            <feTurbulence type="fractalNoise" baseFrequency=".46" numOctaves="3" stitchTiles="stitch"/>
+            <feColorMatrix type="saturate" values="0"/>
+            <feComposite in2="SourceAlpha" operator="in"/>
+          </filter>
+          <!-- Cada lindero se reutiliza para el relleno y para dibujar la selección por encima de los vecinos. -->
+          <g id="herencia">
+            <path class="horizontal" pathLength="1" d="M100 136 322 90 362 286 142 332Z"/>
+            <path class="vertical" pathLength="1" d="M20 79 179 50 200 163 158 171 40 193Z"/>
+          </g>
+          <g id="compra">
+            <path class="horizontal" pathLength="1" d="M322 90 503 52 544 248 426 273 362 286Z"/>
+            <path class="vertical" pathLength="1" d="M179 50 297 28 317 141 200 163Z"/>
+          </g>
+          <g id="venta">
+            <path class="horizontal" pathLength="1" d="M503 52 653 87 699 236 544 248Z"/>
+            <path class="vertical" pathLength="1" d="M40 193 158 171 176 274 58 296Z"/>
+          </g>
+          <g id="linderos">
+            <path class="horizontal" pathLength="1" d="M142 332 362 286 426 273 459 443 179 501Z"/>
+            <path class="vertical" pathLength="1" d="M158 171 200 163 317 141 294 252 176 274Z"/>
+          </g>
+          <g id="escritura">
+            <path class="horizontal" pathLength="1" d="M426 273 544 248 699 236 657 402 459 443Z"/>
+            <path class="vertical" pathLength="1" d="M58 296 176 274 294 252 307 345 75 388Z"/>
+          </g>
+        </defs>
+        <g aria-hidden="true" class="horizontal">
+          <g class="vecinos">
+            <path d="M115 89 542 0M167 78 150 0M312 48 302 0M564 0 683 28 713 122M683 28 692 0M0 234 66 220 48 137M66 220 130 510 0 537M0 388 98 365M0 403 101 380M150 586 680 476 724 530M221 571 227 600M369 541 381 600M512 511 532 600M672 478 646 600"/>
+            <path class="auxiliar" d="M0 244 58 232 116 500 0 524M129 100 609 0M166 594 677 488 705 534"/>
+            <use href="#cruz" x="40" y="302"/><use href="#cruz" x="574" y="553"/>
+            <use href="#cruz" x="382" y="23"/><use href="#cruz" x="74" y="463"/>
+          </g>
+          <g class="vias">
+            <path class="calzada" d="M0 547 164 513 169 504 89 135 52 144 130 510 0 537ZM177 509 662 409 676 457 671 468 177 570Z"/>
+            <path d="M177 509 662 409 666 414 676 457 671 468 177 570M96 129 508 43 660 79 709 236 667 404M89 135 169 504 164 513 0 547"/>
+            <path class="eje" d="M126 547 289 513M572 455 658 437M76 155 148 485M149 104 507 30 679 69"/>
+          </g>
+          <text class="rotulo"><textPath href="#calle" startOffset="50%">Calle Los Cipreses</textPath></text>
+          <g class="orillas">
+            <path d="M702-5C709 64 814 60 759 143S710 240 718 302 650 423 687 500 789 542 778 610M748-10C773 38 881 63 809 165S797 266 794 309 739 427 751 460 855 511 854 558"/>
+            <path d="M691-5C695 57 807 53 743 143M699 331C686 384 651 431 672 494S763 555 759 610M805 243C849 352 748 427 783 460L857 497"/>
+          </g>
+          <path class="quebrada" d="M719-6C730 59 840 63 774 151S733 260 736 308 663 424 705 494 815 534 798 610L827 610C845 523 756 522 730 477S776 359 776 305 748 255 795 163 754 50 736-6Z"/>
+          <path class="corriente" d="M738 21Q747 35 762 43M777 57Q807 78 800 103M718 410Q693 462 724 494M741 508C759 528 814 548 811 581M731 470Q734 490 774 512"/>
+          <text class="rio"><textPath href="#agua" startOffset="50%">Quebrada Honda</textPath></text>
+          <use href="#norte" x="58" y="75"/>
+          <g class="escala" transform="translate(10 574)">
+            <path stroke="currentColor" fill="none" d="M0 0H100V6H0Z"/>
+            <path d="M0 0H25V6H0ZM50 0H100V6H50Z"/>
+            <text x="0" y="-6">0</text><text x="47" y="-6">5</text><text x="90" y="-6">10 m</text>
+          </g>
+        </g>
+        <g aria-hidden="true" class="vertical">
+          <g class="vecinos">
+            <path d="M70 41 290 0M120 32 114 0M225 12 223 0M0 192 9 190 47 392 0 401M0 315 32 309M129 430 317 396 325 430M249 408 254 430"/>
+          </g>
+          <g class="vias">
+            <path class="calzada" d="M75 392 312 347 316 390 105 430 81 430Z"/>
+            <path d="M14 78 71 393 0 406M18 74 300 22 322 141 299 251 312 347 75 392M105 430 316 390 337 425"/>
+            <path class="eje" d="M74 413 126 403M269 376 314 368M66 57 302 12"/>
+          </g>
+          <text class="rotulo"><textPath href="#calle-movil" startOffset="50%">Calle Los Cipreses</textPath></text>
+          <path class="quebrada" d="M316-4C311 39 358 57 338 139S303 238 318 291 318 384 359 422L366 409C337 383 350 332 333 284S337 201 353 142 329 35 329-4Z"/>
+          <path class="corriente" d="M326 26 Q351 69 348 89M343 149Q305 252 331 303M337 356Q336 384 352 401"/>
+          <use href="#norte" transform="translate(28 45) scale(.62)"/>
+        </g>
+        <a href="#caso-heredamos" class="rosa" aria-label="Heredamos">
+          <use href="#herencia"/>
+          <text aria-hidden="true">Heredamos</text>
+        </a>
+        <a href="#caso-comprar" class="amarillo" aria-label="Voy a comprar">
+          <use href="#compra"/>
+          <text aria-hidden="true" y="-.18em">Voy a <tspan x="0" dy="1.05em">comprar</tspan></text>
+        </a>
+        <a href="#caso-vender" class="verde" aria-label="Voy a vender">
+          <use href="#venta"/>
+          <text aria-hidden="true" y="-.18em">Voy a <tspan x="0" dy="1.05em">vender</tspan></text>
+        </a>
+        <a href="#caso-linderos" class="celeste" aria-label="Pelea de linderos">
+          <use href="#linderos"/>
+          <text aria-hidden="true" y="-.18em">Pelea de <tspan x="0" dy="1.05em">linderos</tspan></text>
+        </a>
+        <a href="#caso-escritura" class="lila" aria-label="No tengo escritura">
+          <use href="#escritura"/>
+          <text aria-hidden="true" y="-.18em">No tengo <tspan x="0" dy="1.05em">escritura</tspan></text>
+        </a>
+        <g aria-hidden="true" class="anotaciones">
+          <g class="horizontal">
+            <path class="papel" d="M100 136 503 52 653 87 699 236 657 402 179 501Z"/>
+            <g class="cotas">
+              <text transform="translate(216 136) rotate(-12)">22,67 m</text>
+              <text transform="translate(418 93) rotate(-12)">18,49 m</text>
+              <text transform="translate(577 91) rotate(13)">15,40 m</text>
+              <text transform="translate(655 166) rotate(73)">15,60 m</text>
+              <text transform="translate(664 315) rotate(-76)">17,12 m</text>
+              <text transform="translate(555 411) rotate(-12)">20,22 m</text>
+              <text transform="translate(317 460) rotate(-12)">28,59 m</text>
+              <text transform="translate(180 413) rotate(-102)">17,30 m</text>
+              <text transform="translate(143 229) rotate(-102)">20,04 m</text>
+              <text transform="translate(320 192) rotate(78)">20,00 m</text>
+              <text transform="translate(502 154) rotate(78)">20,02 m</text>
+              <text transform="translate(422 360) rotate(79)">17,32 m</text>
+              <text transform="translate(249 298) rotate(-12)">22,48 m</text>
+              <text transform="translate(471 251) rotate(-12)">12,06 m</text>
+              <text transform="translate(620 230) rotate(-5)">15,55 m</text>
+            </g>
+          </g>
+          <g class="vertical">
+            <path class="papel" d="M20 79 297 28 317 141 294 252 307 345 75 388Z"/>
+            <g class="cotas">
+              <text transform="translate(101 77) rotate(-10.5)">22,67 m</text>
+              <text transform="translate(240 52) rotate(-10.5)">16,84 m</text>
+              <text transform="translate(43 132) rotate(-100)">16,23 m</text>
+              <text transform="translate(176 110) rotate(80)">16,12 m</text>
+              <text transform="translate(294 88) rotate(80)">16,10 m</text>
+              <text transform="translate(97 174) rotate(-10.5)">16,84 m</text>
+              <text transform="translate(256 144) rotate(-10.5)">16,70 m</text>
+              <text transform="translate(119 277) rotate(-10.5)">16,84 m</text>
+              <text transform="translate(234 255) rotate(-10.5)">16,84 m</text>
+              <text transform="translate(191 359) rotate(-10.5)">33,10 m</text>
+            </g>
+          </g>
+          <use class="rosa" href="#herencia"/>
+          <use class="amarillo" href="#compra"/>
+          <use class="verde" href="#venta"/>
+          <use class="celeste" href="#linderos"/>
+          <use class="lila" href="#escritura"/>
+        </g>
+      </svg>
+    </div>
+
+    <section id="casos" aria-label="Casos">
+      <article id="caso-heredamos" class="rosa" aria-labelledby="titulo-heredamos" tabindex="-1">
+        <div class="ancho detalle">
+          <div>
+            <h2 id="titulo-heredamos">Heredamos</h2>
+            <p>Primero revisamos quiénes heredan y si ya hicieron la posesión efectiva para reconocer a los herederos. Luego vemos cómo repartir el terreno entre ustedes mediante la partición.</p>
+          </div>
+          <div class="papeles">
+            <h3>Traiga lo que tenga</h3>
+            <ul>
+              <li>Partida de defunción de su familiar</li>
+              <li>Partidas de nacimiento de los herederos</li>
+              <li>Escritura del terreno</li>
+            </ul>
+          </div>
+          <a class="boton" href="https://wa.me/?text=Hola%2C%20heredamos%20un%20terreno%20y%20queremos%20saber%20qu%C3%A9%20necesitamos%20para%20repartirlo." rel="noopener noreferrer">
+            <svg aria-hidden="true"><use href="#whatsapp"/></svg>Contar mi caso por WhatsApp
+          </a>
+        </div>
+      </article>
+      <article id="caso-comprar" class="amarillo" aria-labelledby="titulo-comprar" tabindex="-1">
+        <div class="ancho detalle">
+          <div>
+            <h2 id="titulo-comprar">Voy a comprar</h2>
+            <p>Antes de firmar, revisamos en el Registro de la Propiedad quién es el dueño del terreno. También comprobamos si hay gravámenes, como una hipoteca, que podrían afectar la compra.</p>
+          </div>
+          <div class="papeles">
+            <h3>Traiga lo que tenga</h3>
+            <ul>
+              <li>Copia de la escritura del vendedor</li>
+              <li>Certificado de gravámenes</li>
+              <li>Borrador de la promesa de compraventa</li>
+            </ul>
+          </div>
+          <a class="boton" href="https://wa.me/?text=Hola%2C%20voy%20a%20comprar%20un%20terreno%20y%20quisiera%20revisar%20qui%C3%A9n%20es%20el%20due%C3%B1o%20y%20si%20hay%20grav%C3%A1menes%20antes%20de%20firmar." rel="noopener noreferrer">
+            <svg aria-hidden="true"><use href="#whatsapp"/></svg>Contar mi caso por WhatsApp
+          </a>
+        </div>
+      </article>
+      <article id="caso-vender" class="verde" aria-labelledby="titulo-vender" tabindex="-1">
+        <div class="ancho detalle">
+          <div>
+            <h2 id="titulo-vender">Voy a vender</h2>
+            <p>Antes de ofrecer el terreno, revisamos que la escritura esté a su nombre y que los datos coincidan con el registro. También vemos qué pagos municipales debe poner al día.</p>
+          </div>
+          <div class="papeles">
+            <h3>Traiga lo que tenga</h3>
+            <ul>
+              <li>Escritura del terreno</li>
+              <li>Comprobante de pago del impuesto predial</li>
+              <li>Ficha catastral del municipio</li>
+            </ul>
+          </div>
+          <a class="boton" href="https://wa.me/?text=Hola%2C%20voy%20a%20vender%20un%20terreno%20y%20necesito%20revisar%20la%20escritura%20y%20los%20pagos%20municipales." rel="noopener noreferrer">
+            <svg aria-hidden="true"><use href="#whatsapp"/></svg>Contar mi caso por WhatsApp
+          </a>
+        </div>
+      </article>
+      <article id="caso-linderos" class="celeste" aria-labelledby="titulo-linderos" tabindex="-1">
+        <div class="ancho detalle">
+          <div>
+            <h2 id="titulo-linderos">Pelea de linderos</h2>
+            <p>Comparamos los límites de la escritura y del plano con las señales que hay en el terreno. Antes de pensar en un juicio, buscamos una forma de llegar a un acuerdo con su vecino.</p>
+          </div>
+          <div class="papeles">
+            <h3>Traiga lo que tenga</h3>
+            <ul>
+              <li>Escritura del terreno</li>
+              <li>Plano con las medidas del lote</li>
+              <li>Fotos de las cercas o los mojones</li>
+            </ul>
+          </div>
+          <a class="boton" href="https://wa.me/?text=Hola%2C%20tengo%20un%20desacuerdo%20con%20mi%20vecino%20sobre%20los%20linderos%20del%20terreno%20y%20quiero%20saber%20c%C3%B3mo%20proceder." rel="noopener noreferrer">
+            <svg aria-hidden="true"><use href="#whatsapp"/></svg>Contar mi caso por WhatsApp
+          </a>
+        </div>
+      </article>
+      <article id="caso-escritura" class="lila" aria-labelledby="titulo-escritura" tabindex="-1">
+        <div class="ancho detalle">
+          <div>
+            <h2 id="titulo-escritura">No tengo escritura</h2>
+            <p>Primero revisamos cómo llegó el terreno a sus manos y qué constancia tiene de ello. Con esos datos le explicamos qué vía legal corresponde a su situación.</p>
+          </div>
+          <div class="papeles">
+            <h3>Traiga lo que tenga</h3>
+            <ul>
+              <li>Contrato privado o recibo de compra</li>
+              <li>Comprobantes de pago del impuesto predial</li>
+              <li>Planillas de agua o luz del predio</li>
+            </ul>
+          </div>
+          <a class="boton" href="https://wa.me/?text=Hola%2C%20no%20tengo%20escritura%20de%20mi%20terreno%20y%20quisiera%20explicar%20c%C3%B3mo%20lo%20obtuve%20para%20conocer%20mis%20opciones." rel="noopener noreferrer">
+            <svg aria-hidden="true"><use href="#whatsapp"/></svg>Contar mi caso por WhatsApp
+          </a>
+        </div>
+      </article>
+    </section>
+
+    <section class="ancho proceso" id="como-trabajamos">
+      <h2>Cómo trabajamos</h2>
+      <ol>
+        <li>
+          <h3>Nos escribe</h3>
+          <p>Cuéntenos por WhatsApp dónde queda el terreno y qué le preocupa.</p>
+        </li>
+        <li>
+          <h3>Revisamos los papeles</h3>
+          <p>Le explicamos qué dicen sus documentos y qué información falta.</p>
+        </li>
+        <li>
+          <h3>Usted decide</h3>
+          <p>Recibe por escrito qué se puede hacer y cuánto cuesta antes de decidir si desea continuar.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="ancho preguntas" id="preguntas">
+      <h2>Preguntas</h2>
+      <div>
+        <details>
+          <summary>¿Y si no tengo todos los papeles?</summary>
+          <p>Empiece con lo que tenga, aunque sea una foto o un recibo. Le indicamos qué más hace falta y dónde puede pedirlo.</p>
+        </details>
+        <details>
+          <summary>¿Atienden a quien vive fuera del país?</summary>
+          <p>Sí. Podemos revisar su caso a distancia y explicarle si algún trámite requiere que alguien lo represente en Ecuador.</p>
+        </details>
+        <details>
+          <summary>¿Cuánto cuesta?</summary>
+          <p>Depende de los documentos y los trámites que necesite. Le entregamos un presupuesto por escrito para que lo revise antes de decidir.</p>
+        </details>
+        <details>
+          <summary>¿Mi caso se puede resolver sin juicio?</summary>
+          <p>En algunos casos es posible llegar a un acuerdo. Para saber si es una opción, hay que revisar los papeles y conocer la posición de las otras personas.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="cierre">
+      <h2>Cuéntenos su caso</h2>
+      <a class="boton" href="https://wa.me/?text=Hola%2C%20quisiera%20contarles%20mi%20caso%20sobre%20un%20terreno." rel="noopener noreferrer">
+        <svg aria-hidden="true"><use href="#whatsapp"/></svg>Escribir por WhatsApp
+      </a>
+    </section>
+  </main>
+  <footer>
+    <div class="ancho pie">
+      <div>
+        <a href="#inicio" class="marca"><img src="favicon.svg" width="36" height="36" alt="">Lindero</a>
+        <p>Tierras y herencias en Loja, Ecuador</p>
+      </div>
+      <div>
+        <p><strong>Web de demostración. Lindero es un estudio ficticio.</strong></p>
+        <p>Contenido orientativo, no es asesoría legal.</p>
+        <p>Esta página no usa cookies ni formularios. Las tipografías se cargan desde Google, que recibe la dirección IP de quien la visita. Al pulsar un enlace de WhatsApp se aplican las condiciones de WhatsApp.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
