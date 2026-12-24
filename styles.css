@@ -343,3 +343,5 @@ details p { padding: 0 38px 24px 0; max-width: 65ch; }
   .cabecera .boton svg { display: none; }
   .aviso { padding-inline: 4px; }
 }
+
+.destino, .detalle .destino { margin: 14px 0 0; font-size: 16px; }
